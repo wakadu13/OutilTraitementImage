@@ -1,0 +1,4 @@
+# Les scripts Linux doivent garder des fins de ligne LF, meme sous Windows.
+*.sh text eol=lf
+TD1_cpp/outils/linux-bin/* text eol=lf
+*.bat text eol=crlf

@@ -1,0 +1,5 @@
+{
+  "argv": ["python", "{resource_dir}/noyau_cpp.py", "-f", "{connection_file}"],
+  "display_name": "C++20 (programmes)",
+  "language": "c++"
+}

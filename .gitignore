@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Fichiers produits par les notebooks
+fichiers_crees/
+.ipynb_checkpoints/
+
+# Executables compiles
+*.exe
+*.o
+*.obj
+
+# Environnements pixi et builds C++
+.pixi/
+sorties/

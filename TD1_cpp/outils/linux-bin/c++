@@ -1,0 +1,5 @@
+#!/bin/sh
+# Le noyau Jupyter xeus-cpp demande a la commande "c++" ou sont les en-tetes
+# standard. On lui repond avec le clang de l'environnement pixi : avec le GCC du
+# systeme, il recupererait des en-tetes (emmintrin.h...) que clang ne compile pas.
+exec x86_64-conda-linux-gnu-clang++ "$@"

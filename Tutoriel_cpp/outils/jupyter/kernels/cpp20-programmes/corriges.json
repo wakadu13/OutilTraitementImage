@@ -1,0 +1,1789 @@
+{
+ "0.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Bonjour le monde !\nJe m'appelle Nicolas.\n"
+   }
+  ]
+ },
+ "1.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Vies : 3\nScore : 10\n"
+   }
+  ]
+ },
+ "1.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "7\n",
+    "sortie": "Entre un entier : Le double de 7 est 14\nLe triple de 7 est 21\n"
+   }
+  ]
+ },
+ "1.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3 8\n",
+    "sortie": "Entre deux entiers : a = 8, b = 3\n"
+   }
+  ]
+ },
+ "1.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3725\n",
+    "sortie": "Entre un nombre de secondes : 3725 s = 1 h 2 min 5 s\n"
+   },
+   {
+    "entree": "59\n",
+    "sortie": "Entre un nombre de secondes : 59 s = 0 h 0 min 59 s\n"
+   }
+  ]
+ },
+ "1.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "10 12 15\n",
+    "sortie": "Entre trois notes : Moyenne : 12.3333\n"
+   }
+  ]
+ },
+ "1.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "4.5\n2\n",
+    "sortie": "Largeur : Hauteur : Aire : 9\nPerimetre : 13\n"
+   }
+  ]
+ },
+ "1.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "1.5\n",
+    "sortie": "Durée écoulée (s) : Nouvelle position : 8.5\n"
+   }
+  ]
+ },
+ "1.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "472\n",
+    "sortie": "Entre un nombre à 3 chiffres : Centaines : 4, dizaines : 7, unités : 2\nSomme des chiffres : 13\n"
+   },
+   {
+    "entree": "905\n",
+    "sortie": "Entre un nombre à 3 chiffres : Centaines : 9, dizaines : 0, unités : 5\nSomme des chiffres : 14\n"
+   }
+  ]
+ },
+ "2.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "49\n9\n212\n--------------------\n"
+   }
+  ]
+ },
+ "2.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Bienvenue !\nRésultat : 37\n"
+   }
+  ]
+ },
+ "2.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "6\n7\n",
+    "sortie": "Entre un entier : Entre un entier : Le résultat est 41\n"
+   }
+  ]
+ },
+ "2.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "6\n7\n",
+    "sortie": "Entre un entier : Entre un entier : Le résultat est 41\n"
+   }
+  ]
+ },
+ "2.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "5 km = 5000 m\n5 km = 3.10685 miles\n"
+   }
+  ]
+ },
+ "2.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Démarrage\nFin\n"
+   }
+  ]
+ },
+ "3.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "15\n"
+   }
+  ]
+ },
+ "4.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "short        : 2 octets, de -32768 à 32767\nint          : 4 octets, de -2147483648 à 2147483647\nlong long    : 8 octets, de -9223372036854775808 à 9223372036854775807\nunsigned int : 4 octets, de 0 à 4294967295\n"
+   }
+  ]
+ },
+ "4.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "12\n",
+    "sortie": "Entre un entier : 12 est pair\n"
+   },
+   {
+    "entree": "-7\n",
+    "sortie": "Entre un entier : -7 est impair\n"
+   }
+  ]
+ },
+ "4.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "g\n",
+    "sortie": "Entre un caractère : Le code de 'g' est 103\nLe caractère suivant est 'h'\n"
+   }
+  ]
+ },
+ "4.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "QQ3\n"
+   }
+  ]
+ },
+ "4.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Plus de munitions\n"
+   }
+  ]
+ },
+ "4.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1.66667\n"
+   }
+  ]
+ },
+ "4.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "100\n",
+    "sortie": "Hauteur de la tour (m) : À 0 s, la balle est à 100 m\nÀ 1 s, la balle est à 95.095 m\nÀ 2 s, la balle est à 80.38 m\nÀ 3 s, la balle est à 55.855 m\nÀ 4 s, la balle est à 21.52 m\nÀ 5 s, la balle est au sol\n"
+   }
+  ]
+ },
+ "4.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "16777216\n16777217\n"
+   }
+  ]
+ },
+ "5.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Le joueur a atteint le bord droit\n"
+   }
+  ]
+ },
+ "5.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "13\n47\nc8\n00100101\n"
+   }
+  ]
+ },
+ "5.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "25\nJean Dupont\n",
+    "sortie": "Ton âge : Ton nom complet : Bonjour Jean Dupont, tu as 25 ans.\nTon nom fait 11 caractères.\n"
+   }
+  ]
+ },
+ "5.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "J.D.\n"
+   }
+  ]
+ },
+ "5.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "Jean Dupont\nAda Lovelace\n",
+    "sortie": "Premier nom : Second nom : Ada Lovelace est le plus long\n"
+   },
+   {
+    "entree": "Zoé\nLéa\n",
+    "sortie": "Premier nom : Second nom : Zoé et Léa ont la même longueur\n"
+   }
+  ]
+ },
+ "5.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Bonjour Alex\n"
+   }
+  ]
+ },
+ "5.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "glb\ngz\n[]\n"
+   }
+  ]
+ },
+ "5.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "le petit chat dort\nt\n",
+    "sortie": "Phrase : Lettre : La lettre 't' apparaît 4 fois\n"
+   }
+  ]
+ },
+ "6.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "false true true false\n"
+   }
+  ]
+ },
+ "6.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "true false true\n"
+   }
+  ]
+ },
+ "6.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "0 2\n3 1\n"
+   }
+  ]
+ },
+ "6.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1024\n1\n1000000000000000\n"
+   }
+  ]
+ },
+ "6.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "== : false\npresqueEgal : true\n"
+   }
+  ]
+ },
+ "6.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "empoisonné : true\nbouclier : false\n0110\n"
+   }
+  ]
+ },
+ "6.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "e62937ff\n"
+   }
+  ]
+ },
+ "6.11": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "5 5\n"
+   }
+  ]
+ },
+ "7.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Appel n°1\nAppel n°2\nAppel n°3\n"
+   }
+  ]
+ },
+ "7.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Mon jeu : 800 x 450\nAire : 360000 pixels\n"
+   }
+  ]
+ },
+ "7.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Score : 70\n"
+   }
+  ]
+ },
+ "7.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "18 900\n"
+   }
+  ]
+ },
+ "7.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Plateau de 3 x 3\n"
+   }
+  ]
+ },
+ "7.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1 2\n1000 1001\n5000\n"
+   }
+  ]
+ },
+ "8.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "7\n",
+    "sortie": "Table de : 7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70\n"
+   }
+  ]
+ },
+ "8.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "5050 5050\n"
+   }
+  ]
+ },
+ "8.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1\n2\nFizz\n4\nBuzz\nFizz\nPop\n8\nFizz\nBuzz\n11\nFizz\n13\nPop\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizzPop\n22\n23\nFizz\nBuzz\n26\nFizz\nPop\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzzPop\nFizz\n37\n38\nFizz\nBuzz\n41\nFizzPop\n43\n44\nFizzBuzz\n46\n47\nFizz\nPop\nBuzz\nFizz\n52\n53\nFizz\nBuzz\nPop\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizzPop\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzzPop\n71\nFizz\n73\n74\nFizzBuzz\n76\nPop\nFizz\n79\nBuzz\nFizz\n82\n83\nFizzPop\nBuzz\n86\nFizz\n88\n89\nFizzBuzz\nPop\n92\nFizz\n94\nBuzz\nFizz\n97\nPop\nFizz\nBuzz\n101\nFizz\n103\n104\nFizzBuzzPop\n"
+   }
+  ]
+ },
+ "8.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "a 97\nb 98\nc 99\nd 100\ne 101\nf 102\ng 103\nh 104\ni 105\nj 106\nk 107\nl 108\nm 109\nn 110\no 111\np 112\nq 113\nr 114\ns 115\nt 116\nu 117\nv 118\nw 119\nx 120\ny 121\nz 122\n"
+   }
+  ]
+ },
+ "8.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "   *\n  **\n ***\n****\n\n* * * * \n* * * \n* * \n* \n"
+   }
+  ]
+ },
+ "8.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3 * 4\n",
+    "sortie": "Calcul (ex: 3 * 4) : 12\n"
+   },
+   {
+    "entree": "5 / 0\n",
+    "sortie": "Calcul (ex: 3 * 4) : Division par zéro\n"
+   },
+   {
+    "entree": "2 ? 3\n",
+    "sortie": "Calcul (ex: 3 * 4) : Opérateur inconnu : ?\n"
+   }
+  ]
+ },
+ "8.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 \n"
+   }
+  ]
+ },
+ "8.10": {
+  "stable": false,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1: 967\n2: 1028\n3: 1006\n4: 1005\n5: 1001\n6: 993\n"
+   }
+  ]
+ },
+ "8.13": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "6171 en 261 étapes\n"
+   }
+  ]
+ },
+ "9.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "OK\n"
+   }
+  ]
+ },
+ "9.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "12\n15\n9\n-1\n",
+    "sortie": "Note (-1 pour finir) : Note (-1 pour finir) : Note (-1 pour finir) : Note (-1 pour finir) : Moyenne : 12\n"
+   }
+  ]
+ },
+ "9.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "abc\n2.5\n4\n",
+    "sortie": "Premier nombre : Saisie invalide, recommence.\nPremier nombre : Second nombre : Somme : 6.5\n"
+   }
+  ]
+ },
+ "9.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "x\n*abc\n",
+    "sortie": "Opérateur (+ - * /) : Opérateur invalide.\nOpérateur (+ - * /) : Tu as choisi *\n"
+   }
+  ]
+ },
+ "9.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "1\nabc\n9\n4\n",
+    "sortie": "\n=== MENU ===\n1) Nouvelle partie\n2) Charger\n3) Options\n4) Quitter\nTon choix : Lancement d'une nouvelle partie...\n\n=== MENU ===\n1) Nouvelle partie\n2) Charger\n3) Options\n4) Quitter\nTon choix : Entre un nombre.\nTon choix : Choisis entre 1 et 4.\nTon choix : Au revoir.\n"
+   }
+  ]
+ },
+ "10.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "66.6667\n"
+   }
+  ]
+ },
+ "10.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "93\n39\n"
+   }
+  ]
+ },
+ "10.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "false\ntrue\ntrue\n"
+   }
+  ]
+ },
+ "10.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 -1 2.5 -0.5\n"
+   }
+  ]
+ },
+ "11.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "entier : 5\nréel : 5.5\ntexte : abc\nentier : 99\nréel : 5.5\n"
+   }
+  ]
+ },
+ "11.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "[#########...........] 45%\n[###############.....] 75%\n[=======   ] 70%\n"
+   }
+  ]
+ },
+ "11.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 1\n2.5 1.5\nchien chat\n"
+   }
+  ]
+ },
+ "11.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1.66667\n2.5\n"
+   }
+  ]
+ },
+ "11.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Tous les static_assert passent : le programme a compilé !\n"
+   }
+  ]
+ },
+ "11.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "8\n1\n"
+   }
+  ]
+ },
+ "11.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "64 128 256 512 1024\n"
+   }
+  ]
+ },
+ "12.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 1\n1 2\n"
+   }
+  ]
+ },
+ "12.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "positif\nJoueur 1\n"
+   }
+  ]
+ },
+ "12.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 9\n2 9\n1 7\n"
+   }
+  ]
+ },
+ "12.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3 0 5\n"
+   }
+  ]
+ },
+ "12.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "\"42\" → 42\n\"-7\" → -7\n\"12a\" → invalide\n\"\" → invalide\n\"-\" → invalide\n"
+   }
+  ]
+ },
+ "12.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "120 680\nAucun joueur\n"
+   }
+  ]
+ },
+ "13.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "nord (opposée : sud)\nest (opposée : ouest)\nsud (opposée : nord)\nouest (opposée : est)\nnord (opposée : sud)\n"
+   }
+  ]
+ },
+ "13.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3/4\n2/5\n",
+    "sortie": "Entre une fraction (ex: 3/4) : Entre une fraction (ex: 3/4) : Produit : 6/20\n"
+   }
+  ]
+ },
+ "13.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Vues : 12000\nClics : 2.5 %\nGain par clic : 0.12 €\nGain total : 36 €\n"
+   }
+  ]
+ },
+ "13.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "40 24\n"
+   }
+  ]
+ },
+ "13.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "80\n100\n"
+   }
+  ]
+ },
+ "13.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "6 7\n"
+   }
+  ]
+ },
+ "13.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "j → en jeu\np → pause\nx → pause\np → en jeu\nx → game over\nm → menu\n"
+   }
+  ]
+ },
+ "13.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2C(2) 3C(3) 4C(4) 5C(5) 6C(6) 7C(7) 8C(8) 9C(9) 10C(10) VC(10) DC(10) RC(10) AC(11) \n2K(2) 3K(3) 4K(4) 5K(5) 6K(6) 7K(7) 8K(8) 9K(9) 10K(10) VK(10) DK(10) RK(10) AK(11) \n2T(2) 3T(3) 4T(4) 5T(5) 6T(6) 7T(7) 8T(8) 9T(9) 10T(10) VT(10) DT(10) RT(10) AT(11) \n2P(2) 3P(3) 4P(4) 5P(5) 6P(6) 7P(7) 8P(8) 9P(9) 10P(10) VP(10) DP(10) RP(10) AP(11) \n"
+   }
+  ]
+ },
+ "14.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Point2D(0, 0)\nPoint2D(3, 4)\nDistance : 5\n"
+   }
+  ]
+ },
+ "14.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1 2 3 0 1 2 \n"
+   }
+  ]
+ },
+ "14.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Aria niveau 1\n"
+   }
+  ]
+ },
+ "14.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "29/2/2024\n1/3/2024\n1/1/2024\n1/1/2000\n"
+   }
+  ]
+ },
+ "14.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Copie de fond\n1280x720\n"
+   }
+  ]
+ },
+ "14.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Avance de 5 m\nAvance de 1500 m\n"
+   }
+  ]
+ },
+ "14.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "( )\n( 5 3 8 )\nDépilé : 8\n( 5 3 )\nPile vide\n"
+   }
+  ]
+ },
+ "15.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Point2D(0, 0)\n5\n"
+   }
+  ]
+ },
+ "15.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Score : 120\nFin\n"
+   }
+  ]
+ },
+ "15.5": {
+  "stable": false,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Boucle : 208 ms\n18.3047\n"
+   }
+  ]
+ },
+ "15.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1\n3 3\n1\n"
+   }
+  ]
+ },
+ "15.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "32 32\n"
+   }
+  ]
+ },
+ "15.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "true 20\n0 0.3\n"
+   }
+  ]
+ },
+ "15.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Chargement de décor\nChargement de musique\nChargement de ennemis\nNiveau prêt\n--- partie ---\nFin du niveau\nLibération de ennemis\nLibération de musique\nLibération de décor\n"
+   }
+  ]
+ },
+ "16.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Somme : 75\nMin : 7\nMax : 18\nMoyenne : 12.5\nAu-dessus : 3\n"
+   }
+  ]
+ },
+ "16.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3\n10\n20\n30\n",
+    "sortie": "Combien de nombres ? Nombre 1 : Nombre 2 : Nombre 3 : À l'envers : 30 20 10 \n"
+   }
+  ]
+ },
+ "16.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "arc trouvé à l'indice 1\n4\n999\n"
+   }
+  ]
+ },
+ "16.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "-2 8 10 \n3 8 10 5 \n"
+   }
+  ]
+ },
+ "16.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "4 3 2 1 |\n3 2 1 |\n|\n"
+   }
+  ]
+ },
+ "16.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Réallocation : capacité 0 → 1\nRéallocation : capacité 1 → 2\nRéallocation : capacité 2 → 4\nRéallocation : capacité 4 → 8\nRéallocation : capacité 8 → 16\nRéallocation : capacité 16 → 32\nRéallocation : capacité 32 → 64\nRéallocation : capacité 64 → 128\n8 réallocations\n\n0 réallocations\n\n"
+   }
+  ]
+ },
+ "16.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "14\n14\n-999\n"
+   }
+  ]
+ },
+ "16.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Force : 12\nAgilité : 17\nIntelligence : 9\nEndurance : 14\nMeilleure : Agilité\n"
+   }
+  ]
+ },
+ "16.11": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 \n78498 nombres premiers sous un million\n"
+   }
+  ]
+ },
+ "17.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3 x potion = 60\n6 x torche = 30\n2 x corde = 24\nTotal : 114 pièces\n"
+   }
+  ]
+ },
+ "17.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1 2\n"
+   }
+  ]
+ },
+ "17.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 5 25\n15\n"
+   }
+  ]
+ },
+ "17.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": " X |   | O\n---+---+---\n   | X |  \n---+---+---\n   |   | X\nX gagne : true\nO gagne : false\n"
+   }
+  ]
+ },
+ "17.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": ".#........\n..#.......\n###.......\n..........\n..........\n..........\n..........\n..........\n..........\n..........\n\n..........\n#.#.......\n.##.......\n.#........\n..........\n..........\n..........\n..........\n..........\n..........\n\n..........\n..#.......\n#.#.......\n.##.......\n..........\n..........\n..........\n..........\n..........\n..........\n\n..........\n.#........\n..##......\n.##.......\n..........\n..........\n..........\n..........\n..........\n..........\n\n"
+   }
+  ]
+ },
+ "17.10": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "###\n.#.\n...\n\n..#\n.##\n..#\n\n...\n.#.\n###\n\n"
+   }
+  ]
+ },
+ "18.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1 2 3 4 5 6 7 8 9 \n6 parcours\n"
+   }
+  ]
+ },
+ "18.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "true 2 28 0\n"
+   }
+  ]
+ },
+ "18.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Podium :\n1. Sam (10.9 s)\n2. Zoé (11.2 s)\n3. Alex (11.8 s)\nPremier au-dessus de 12 s : Max\n"
+   }
+  ]
+ },
+ "18.5": {
+  "stable": false,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Joueur 1 : 14 20 30 46 50 \nJoueur 2 : 5 22 37 38 40 \nJoueur 3 : 12 16 33 39 51 \nJoueur 4 : 1 31 44 45 47 \n"
+   }
+  ]
+ },
+ "18.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "7 : 1 1\n8 : 0 0\n2 : 1 1\n23 : 1 1\n1 : 0 0\n30 : 0 0\n"
+   }
+  ]
+ },
+ "18.7": {
+  "stable": false,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1000 éléments : sélection 5.26032 ms, std::sort 0.038571 ms\n10000 éléments : sélection 78.653 ms, std::sort 4.55135 ms\n50000 éléments : sélection 972.35 ms, std::sort 2.73255 ms\n"
+   }
+  ]
+ },
+ "18.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "le : 3\nchat : 2\net : 2\n"
+   }
+  ]
+ },
+ "19.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3\n3\n"
+   }
+  ]
+ },
+ "19.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "3\nZoé\nAlex\nSam\n",
+    "sortie": "Combien de noms ? Nom n°1 : Nom n°2 : Nom n°3 : \nListe triée :\nAlex\nSam\nZoé\n"
+   }
+  ]
+ },
+ "19.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "taille 1, capacité 1\ntaille 2, capacité 2\ntaille 3, capacité 4\ntaille 4, capacité 4\ntaille 5, capacité 8\ntaille 6, capacité 8\ntaille 7, capacité 8\ntaille 8, capacité 8\ntaille 9, capacité 16\ntaille 10, capacité 16\nv[9] = 100\n"
+   }
+  ]
+ },
+ "19.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "a[0] = 1, b[0] = 99\n"
+   }
+  ]
+ },
+ "19.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "   1   2   3   4   5\n   2   4   6   8  10\n   3   6   9  12  15\n   4   8  12  16  20\n   5  10  15  20  25\n"
+   }
+  ]
+ },
+ "19.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Total : 45\n"
+   }
+  ]
+ },
+ "19.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Image 5 : 5 projectiles\nImage 10 : 10 projectiles\nImage 15 : 10 projectiles\nImage 20 : 9 projectiles\nImage 25 : 4 projectiles\nImage 30 : 0 projectiles\n"
+   }
+  ]
+ },
+ "20.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "6 * 7\n",
+    "sortie": "Calcul (ex : 6 * 7) : 6 * 7 = 42\n"
+   },
+   {
+    "entree": "1 / 0\n",
+    "sortie": "Calcul (ex : 6 * 7) : Division par zéro\n"
+   },
+   {
+    "entree": "1 ? 2\n",
+    "sortie": "Calcul (ex : 6 * 7) : Opérateur inconnu\n"
+   }
+  ]
+ },
+ "20.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "fibNaif(25) = 75025 en 242785 appels\nfibMemo(25) = 75025 en 49 appels\nfibMemo(80) = 23416728348467685\n"
+   }
+  ]
+ },
+ "20.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Alex (score 450, niveau 2)\nSam (score 300, niveau 7)\nZoé (score 300, niveau 4)\nLou (score 120, niveau 5)\n\nAlex (score 450, niveau 2)\nZoé (score 300, niveau 4)\nLou (score 120, niveau 5)\nSam (score 300, niveau 7)\n\n"
+   }
+  ]
+ },
+ "20.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "0 2 4 6 8 \n10 7 4 1 \n10 12 \n"
+   }
+  ]
+ },
+ "20.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "27\n"
+   }
+  ]
+ },
+ "20.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "##########\n#oooo#ooo#\n#oooo#ooo#\n#oo###ooo#\n#oooooooo#\n##########\n#...#....#\n##########\nCases vides non atteintes : 7\n"
+   }
+  ]
+ },
+ "21.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "5/6\n3/2\n5/3\ntrue\ntrue\n"
+   }
+  ]
+ },
+ "21.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "t = 0.5 s : (0.9, 1.2)\nt = 1 s : (1.8, 2.4)\nt = 1.5 s : (2.7, 3.6)\nt = 2 s : (3.6, 4.8)\nt = 2.5 s : (4.5, 6)\nt = 3 s : (5.4, 7.2)\nt = 3.5 s : (6, 8)\n"
+   }
+  ]
+ },
+ "21.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "00:05\n09:59 10:00 10:01\ntrue\n"
+   }
+  ]
+ },
+ "21.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "(0, 1)\n(0, 1)\n"
+   }
+  ]
+ },
+ "21.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "ray bay raylib (6)\n"
+   }
+  ]
+ },
+ "21.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "2 ennemis à moins de 3 m (foncteur)\n2 ennemis à moins de 3 m (lambda)\n"
+   }
+  ]
+ },
+ "21.9": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "18 true\n"
+   }
+  ]
+ },
+ "22.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "[déplacement un] (capacité 1)\n[déplacement deux] [déplacement un] (capacité 2)\n[déplacement trois] [déplacement un] [déplacement deux] (capacité 4)\n[déplacement quatre] (capacité 4)\n"
+   }
+  ]
+ },
+ "22.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "150 2\n"
+   }
+  ]
+ },
+ "22.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "sauter (1)\nattaquer (3)\nRestantes : 1\n"
+   }
+  ]
+ },
+ "22.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Chargement de arbre\nUtilisateurs de l'arbre : 2\nDéchargement de arbre\nChargement de arbre\nFin\nDéchargement de arbre\n"
+   }
+  ]
+ },
+ "22.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "monde (0, 0)\n  voiture (10, 5)\n    roue avant (12, 4)\n    roue arrière (8, 4)\n  maison (-20, 0)\n    porte (-19, 0)\n"
+   }
+  ]
+ },
+ "23.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Après l'attaque : 30 PV\nHéros boit une potion : 60 PV\nHéros n'a pas de potion !\n"
+   }
+  ]
+ },
+ "23.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Caméra en x = 5 (suit joueur)\nCaméra en x = 7 (suit joueur)\nCaméra en x = 45 (suit boss)\nCaméra en x = 45\n"
+   }
+  ]
+ },
+ "23.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Ana : Maths C++\nBen : C++\nAna : Maths\n"
+   }
+  ]
+ },
+ "23.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Actions mémorisées : 3\nAnnuler : supprimer mur\nAnnuler : poser fenêtre\nAnnuler : peindre\nAutre : 2 actions\n"
+   }
+  ]
+ },
+ "23.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "true 3\n2 1\n"
+   }
+  ]
+ },
+ "23.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Reste : 0\nReste : 0\nReste : 0\nReste : 20\n[pomme x10] [pomme x5] [épée x3] [flèche x10] [flèche x10] [flèche x10] \n"
+   }
+  ]
+ },
+ "24.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "rectangle : aire 12, périmètre 14\ncercle : aire 3.14159, périmètre 6.28319\n"
+   }
+  ]
+ },
+ "24.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Gobelin subit 12 dégâts (reste 18 PV)\nL'armure absorbe 5\nChevalier noir subit 7 dégâts (reste 73 PV)\nL'armure absorbe 3\nChevalier noir subit 0 dégâts (reste 73 PV)\n"
+   }
+  ]
+ },
+ "24.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "[12:00] Démarrage\nCode 404\n"
+   }
+  ]
+ },
+ "25.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Rectangle 3 x 4 : aire 12, périmètre 14\nCercle de rayon 2 : aire 12.5664, périmètre 12.5664\nTriangle 3-4-5 : aire 6, périmètre 12\nLa plus grande : Cercle de rayon 2\n"
+   }
+  ]
+ },
+ "25.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "10\n~Epee\n~Arme\n"
+   }
+  ]
+ },
+ "25.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Originales :\nRectangle 1 x 2\nCercle 3\nCopies :\nRectangle 2 x 4\nCercle 6\n"
+   }
+  ]
+ },
+ "25.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Caisse résiste\nTonneau est détruit\nPNJ : « Belle journée, n'est-ce pas ? »\nLe tonneau est vide\n"
+   }
+  ]
+ },
+ "25.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Le coffre s'ouvre\nLa porte se déverrouille\nLe levier passe en position haute\nRien à faire\n"
+   }
+  ]
+ },
+ "26.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "ajouter(1) : true\najouter(2) : true\najouter(3) : true\najouter(4) : false\nretiré : 1\n2 3 5 \nBienvenue / Niveau 1\nvide : true\n"
+   }
+  ]
+ },
+ "26.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "(2, 4)\n(4, 0, 2)\n14\n"
+   }
+  ]
+ },
+ "26.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "entier\ntype inconnu\npointeur vers flottant\npointeur vers pointeur vers chaîne\n"
+   }
+  ]
+ },
+ "26.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "6 0.75\n5\n3.14159\n"
+   }
+  ]
+ },
+ "26.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Chargement de herbe.png\nChargement de pierre.png\nherbe.png (512 px), 2 textures\nfalse\n"
+   }
+  ]
+ },
+ "27.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": "6 8\n1 0\n0 1\n",
+    "sortie": "Fraction (num den, 0 1 pour quitter) : Simplifiée : 3/4\nFraction (num den, 0 1 pour quitter) : Fraction invalide : dénominateur nul\nFraction (num den, 0 1 pour quitter) : "
+   }
+  ]
+ },
+ "27.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Niveau 1 chargé\nNiveau 2 : réinstalle le jeu (niveau2.txt manquant)\nNiveau 3 : format invalide à la ligne 12\nNiveau 4 : erreur système (std::bad_alloc)\n"
+   }
+  ]
+ },
+ "27.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "1 1\n"
+   }
+  ]
+ },
+ "27.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "\"42\" → 42 | stoi : 42\n\"-7\" → -7 | stoi : -7\n\"12abc\" → invalide | stoi : 12\n\"abc\" → invalide | stoi : exception\n\"99999999999\" → invalide | stoi : exception\n"
+   }
+  ]
+ },
+ "27.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "--- Démarrage normal ---\nAvertissement : config.ini introuvable, configuration par défaut\nOuverture 1280x720\nRessources chargées\nBoucle de jeu...\nFermeture\n--- Démarrage avec ressources corrompues ---\nAvertissement : config.ini introuvable, configuration par défaut\nOuverture 1280x720\nImpossible de charger les ressources : modèle 'heros.glb' corrompu\nFermeture\n"
+   }
+  ]
+ },
+ "28.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": " 1. Sam         12040\n 2. Lou          4410\n 3. Alex         1520\n 4. Zoe           980\n 5. Max           980\n"
+   }
+  ]
+ },
+ "28.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Mon super jeu : 1280x720 (plein écran)\nfps : 60 (valeur par défaut)\n"
+   }
+  ]
+ },
+ "28.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3 objets : [épée] [potion de soin] [clé]\nFichier tronqué : rejeté\n"
+   }
+  ]
+ },
+ "28.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3 sauvegarde(s) :\n  emplacement1 - niveau 4 (9 octets)\n  emplacement2 - niveau 8 (9 octets)\n  emplacement3 - niveau 12 (10 octets)\n2 sauvegarde(s) :\n  emplacement1 - niveau 4 (9 octets)\n  emplacement3 - niveau 12 (10 octets)\n"
+   }
+  ]
+ },
+ "28.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Niveau 10x6 : 2 ennemis, 3 pièces\nNiveau invalide rejeté\n"
+   }
+  ]
+ },
+ "29.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "court.png : 1045185 pixels\nfourgon.png : 175010 pixels\neinstein.png : 120409 pixels\n"
+   }
+  ]
+ },
+ "29.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "fighter, 0 : fighter.jpg fighter4.jpg (2)\nsunset, 200 : sunset.jpg (1)\n.png, 400 : fourgon.png (1)\ninjection : (0)\n"
+   }
+  ]
+ },
+ "29.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "gamma (0.5)\negalisation\nmedian (3)\nsobel\nseuil (128)\n"
+   }
+  ]
+ },
+ "29.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "jpg : 3 images, largeur moyenne 575, hauteur max 1024\npng : 3 images, largeur moyenne 653, hauteur max 885\n"
+   }
+  ]
+ },
+ "29.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "a.png = 100  b.png = 20  \na.png = 70  b.png = 50  \nTransfert de 500 refusé\na.png = 70  b.png = 50  \n"
+   }
+  ]
+ },
+ "29.7": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "fourgon.png\n  1. gaussien\n  2. sobel\n  3. canny\nsunset.jpg\n  (aucun traitement)\njoconde.jpg : image inconnue\n"
+   }
+  ]
+ },
+ "29.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "fourgon.png : 2 traitements\njoconde.jpg : 0 traitements\ngaussien x3\nsobel x2\ncanny x1\n"
+   }
+  ]
+ },
+ "30.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "gamma : 1 (de 0.1 à 5)\nseuil : 128 (de 0 à 255)\nlignes du formulaire : 3\nboutons : 2\n"
+   }
+  ]
+ },
+ "30.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Compteur : 3\nCompteur : 0\nCompteur : 1\n"
+   }
+  ]
+ },
+ "30.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "100 °C = 212 °F\n98.6 °F = 37 °C\n-40 °F = -40 °C\n"
+   }
+  ]
+ },
+ "30.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "signal : seuil 200\nsignal : seuil 200, inversé\n-- réinitialisation\nsignal : seuil 128\n-- encore\nétat : 128 false\n"
+   }
+  ]
+ },
+ "30.6": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Gamma : 0.5 -> moyenne 171\nGamma : 1 -> moyenne 133\nGamma : 2.2 -> moyenne 91\n"
+   }
+  ]
+ },
+ "30.8": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "320 x 240, négatif : non\n320 x 240, négatif : oui\n320 x 240, négatif : non\nmenus : 2\n"
+   }
+  ]
+ },
+ "31.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "fourgon.png : true\ncourt.png : true\neinstein.png : true\ncourt.png (doublon) : false\nAu moins 400 : court.png, fourgon.png\nAu moins 2000 : 0 image(s)\n"
+   }
+  ]
+ },
+ "31.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "\"\" : 6 ligne(s)\n\"fighter\" : 2 ligne(s)\n\"SUNSET\" : 2 ligne(s)\n\"x' OR '1'='1\" : 0 ligne(s)\n"
+   }
+  ]
+ },
+ "31.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "3 image(s), 4 traitement(s)\n3 image(s), 4 traitement(s)\n2 image(s), 1 traitement(s)\n"
+   }
+  ]
+ },
+ "B.2": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "9 9\ntrue false\n1, 2.5, x\n"
+   }
+  ]
+ },
+ "B.3": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "joueur à 20 m → Patrouille (vers le point 1)\njoueur à 12 m → Patrouille (vers le point 2)\njoueur à 8 m → Poursuite (8 m)\njoueur à 5 m → Poursuite (5 m)\njoueur à 1.5 m → Attaque (recharge 3)\njoueur à 1.5 m → Attaque (recharge 2)\njoueur à 1.5 m → Attaque (recharge 1)\njoueur à 1.5 m → Poursuite (1.5 m)\njoueur à 6 m → Poursuite (6 m)\njoueur à 18 m → Patrouille (vers le point 0)\n"
+   }
+  ]
+ },
+ "B.4": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "Vivants à moins de 20 m : Orc Loup Squelette\nLes plus proches : Loup (3.5 m) Gobelin (5 m)\nPV totaux des vivants : 205\n"
+   }
+  ]
+ },
+ "B.5": {
+  "stable": true,
+  "essais": [
+   {
+    "entree": null,
+    "sortie": "0.2 0.5 1 | 0.125 0.5 0.25 1 \nle : 3\net : 2\nchat : 1\nchien : 1\nlapin : 1\n"
+   }
+  ]
+ }
+}

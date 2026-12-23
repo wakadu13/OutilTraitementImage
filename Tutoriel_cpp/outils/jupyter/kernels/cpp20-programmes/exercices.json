@@ -1,0 +1,1992 @@
+[
+ {
+  "id": "0",
+  "titre": "Introduction et outils",
+  "notebook": "00-introduction-et-outils.ipynb",
+  "exercices": [
+   {
+    "numero": "0.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=00-029"
+   },
+   {
+    "numero": "0.2",
+    "titre": "Premier programme",
+    "auto": true,
+    "ancre": "cell-id=00-032"
+   },
+   {
+    "numero": "0.3",
+    "titre": "Provoquer des erreurs",
+    "auto": false,
+    "ancre": "cell-id=00-035"
+   },
+   {
+    "numero": "0.4",
+    "titre": "Le standard utilisé",
+    "auto": false,
+    "ancre": "cell-id=00-038"
+   },
+   {
+    "numero": "0.5",
+    "titre": "Debug contre Release",
+    "auto": false,
+    "ancre": "cell-id=00-041"
+   },
+   {
+    "numero": "0.6",
+    "titre": "Projet CMake à plusieurs exécutables",
+    "auto": false,
+    "ancre": "cell-id=00-045"
+   }
+  ]
+ },
+ {
+  "id": "1",
+  "titre": "Les bases du C++",
+  "notebook": "01-les-bases.ipynb",
+  "exercices": [
+   {
+    "numero": "1.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=01-039"
+   },
+   {
+    "numero": "1.2",
+    "titre": "Trouver les erreurs",
+    "auto": true,
+    "ancre": "cell-id=01-042"
+   },
+   {
+    "numero": "1.3",
+    "titre": "Le double",
+    "auto": true,
+    "ancre": "cell-id=01-045"
+   },
+   {
+    "numero": "1.4",
+    "titre": "Échange",
+    "auto": true,
+    "ancre": "cell-id=01-048"
+   },
+   {
+    "numero": "1.5",
+    "titre": "Conversion de temps",
+    "auto": true,
+    "ancre": "cell-id=01-051"
+   },
+   {
+    "numero": "1.6",
+    "titre": "Moyenne",
+    "auto": true,
+    "ancre": "cell-id=01-054"
+   },
+   {
+    "numero": "1.7",
+    "titre": "Rectangle",
+    "auto": true,
+    "ancre": "cell-id=01-057"
+   },
+   {
+    "numero": "1.8",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=01-060"
+   },
+   {
+    "numero": "1.9",
+    "titre": "🎮 Position du joueur",
+    "auto": true,
+    "ancre": "cell-id=01-064"
+   },
+   {
+    "numero": "1.10",
+    "titre": "Défi : chiffres d'un nombre",
+    "auto": true,
+    "ancre": "cell-id=01-067"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "titre": "Fonctions et fichiers",
+  "notebook": "02-fonctions-et-fichiers.ipynb",
+  "exercices": [
+   {
+    "numero": "2.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=02-054"
+   },
+   {
+    "numero": "2.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=02-057"
+   },
+   {
+    "numero": "2.3",
+    "titre": "Fonctions simples",
+    "auto": true,
+    "ancre": "cell-id=02-061"
+   },
+   {
+    "numero": "2.4",
+    "titre": "Corriger le programme",
+    "auto": true,
+    "ancre": "cell-id=02-064"
+   },
+   {
+    "numero": "2.5",
+    "titre": "Calculatrice en fonctions",
+    "auto": true,
+    "ancre": "cell-id=02-067"
+   },
+   {
+    "numero": "2.6",
+    "titre": "Projet multi-fichiers",
+    "auto": true,
+    "ancre": "cell-id=02-070"
+   },
+   {
+    "numero": "2.7",
+    "titre": "Erreur de liaison volontaire",
+    "auto": false,
+    "ancre": "cell-id=02-073"
+   },
+   {
+    "numero": "2.8",
+    "titre": "Espaces de noms",
+    "auto": true,
+    "ancre": "cell-id=02-076"
+   },
+   {
+    "numero": "2.9",
+    "titre": "Macro de débogage",
+    "auto": true,
+    "ancre": "cell-id=02-079"
+   },
+   {
+    "numero": "2.10",
+    "titre": "🎮 Découper le projet raylib",
+    "auto": false,
+    "ancre": "cell-id=02-082"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "titre": "Déboguer",
+  "notebook": "03-deboguer.ipynb",
+  "exercices": [
+   {
+    "numero": "3.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=03-033"
+   },
+   {
+    "numero": "3.2",
+    "titre": "Trouver le bug par la lecture",
+    "auto": true,
+    "ancre": "cell-id=03-036"
+   },
+   {
+    "numero": "3.3",
+    "titre": "Trouver le bug avec le débogueur",
+    "auto": false,
+    "ancre": "cell-id=03-040"
+   },
+   {
+    "numero": "3.4",
+    "titre": "Pile d'appels",
+    "auto": false,
+    "ancre": "cell-id=03-044"
+   },
+   {
+    "numero": "3.5",
+    "titre": "Sanitizers",
+    "auto": false,
+    "ancre": "cell-id=03-047"
+   },
+   {
+    "numero": "3.6",
+    "titre": "🎮 Déboguer le jeu",
+    "auto": false,
+    "ancre": "cell-id=03-050"
+   },
+   {
+    "numero": "3.7",
+    "titre": "Défi : dichotomie",
+    "auto": false,
+    "ancre": "cell-id=03-053"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "titre": "Types fondamentaux",
+  "notebook": "04-types-fondamentaux.ipynb",
+  "exercices": [
+   {
+    "numero": "4.1",
+    "titre": "Choisir le type",
+    "auto": false,
+    "ancre": "cell-id=04-054"
+   },
+   {
+    "numero": "4.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=04-057"
+   },
+   {
+    "numero": "4.3",
+    "titre": "Tailles et limites",
+    "auto": true,
+    "ancre": "cell-id=04-061"
+   },
+   {
+    "numero": "4.4",
+    "titre": "Pair ou impair",
+    "auto": true,
+    "ancre": "cell-id=04-064"
+   },
+   {
+    "numero": "4.5",
+    "titre": "Code ASCII",
+    "auto": true,
+    "ancre": "cell-id=04-067"
+   },
+   {
+    "numero": "4.6",
+    "titre": "Majuscule",
+    "auto": true,
+    "ancre": "cell-id=04-070"
+   },
+   {
+    "numero": "4.7",
+    "titre": "Le piège des non signés",
+    "auto": false,
+    "ancre": "cell-id=04-073"
+   },
+   {
+    "numero": "4.8",
+    "titre": "Moyenne précise",
+    "auto": true,
+    "ancre": "cell-id=04-077"
+   },
+   {
+    "numero": "4.9",
+    "titre": "Chute libre",
+    "auto": true,
+    "ancre": "cell-id=04-080"
+   },
+   {
+    "numero": "4.10",
+    "titre": "Défi : précision des float",
+    "auto": true,
+    "ancre": "cell-id=04-083"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "titre": "Constantes et chaînes de caractères",
+  "notebook": "05-constantes-et-chaines.ipynb",
+  "exercices": [
+   {
+    "numero": "5.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=05-053"
+   },
+   {
+    "numero": "5.2",
+    "titre": "Remplacer les nombres magiques",
+    "auto": true,
+    "ancre": "cell-id=05-056"
+   },
+   {
+    "numero": "5.3",
+    "titre": "Conversions de bases",
+    "auto": true,
+    "ancre": "cell-id=05-059"
+   },
+   {
+    "numero": "5.4",
+    "titre": "Salutation",
+    "auto": true,
+    "ancre": "cell-id=05-062"
+   },
+   {
+    "numero": "5.5",
+    "titre": "Initiales",
+    "auto": true,
+    "ancre": "cell-id=05-065"
+   },
+   {
+    "numero": "5.6",
+    "titre": "Le plus long",
+    "auto": true,
+    "ancre": "cell-id=05-068"
+   },
+   {
+    "numero": "5.7",
+    "titre": "Trouver l'erreur",
+    "auto": true,
+    "ancre": "cell-id=05-071"
+   },
+   {
+    "numero": "5.8",
+    "titre": "Extraire l'extension",
+    "auto": true,
+    "ancre": "cell-id=05-074"
+   },
+   {
+    "numero": "5.9",
+    "titre": "Compter une lettre",
+    "auto": true,
+    "ancre": "cell-id=05-077"
+   },
+   {
+    "numero": "5.10",
+    "titre": "🎮 Titre centré",
+    "auto": false,
+    "ancre": "cell-id=05-080"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "titre": "Opérateurs (et manipulation de bits)",
+  "notebook": "06-operateurs.ipynb",
+  "exercices": [
+   {
+    "numero": "6.1",
+    "titre": "Priorités",
+    "auto": false,
+    "ancre": "cell-id=06-044"
+   },
+   {
+    "numero": "6.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=06-047"
+   },
+   {
+    "numero": "6.3",
+    "titre": "Année bissextile",
+    "auto": true,
+    "ancre": "cell-id=06-051"
+   },
+   {
+    "numero": "6.4",
+    "titre": "Dans l'intervalle",
+    "auto": true,
+    "ancre": "cell-id=06-054"
+   },
+   {
+    "numero": "6.5",
+    "titre": "Faire boucler un index",
+    "auto": true,
+    "ancre": "cell-id=06-057"
+   },
+   {
+    "numero": "6.6",
+    "titre": "Puissance entière",
+    "auto": true,
+    "ancre": "cell-id=06-060"
+   },
+   {
+    "numero": "6.7",
+    "titre": "Comparaison de flottants",
+    "auto": true,
+    "ancre": "cell-id=06-063"
+   },
+   {
+    "numero": "6.8",
+    "titre": "Court-circuit",
+    "auto": false,
+    "ancre": "cell-id=06-066"
+   },
+   {
+    "numero": "6.9",
+    "titre": "Drapeaux de bits",
+    "auto": true,
+    "ancre": "cell-id=06-069"
+   },
+   {
+    "numero": "6.10",
+    "titre": "🎮 Empaqueter une couleur",
+    "auto": true,
+    "ancre": "cell-id=06-072"
+   },
+   {
+    "numero": "6.11",
+    "titre": "Défi : compter les bits",
+    "auto": true,
+    "ancre": "cell-id=06-075"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "titre": "Portée, durée de vie et liaison",
+  "notebook": "07-portee-duree-liaison.ipynb",
+  "exercices": [
+   {
+    "numero": "7.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=07-044"
+   },
+   {
+    "numero": "7.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=07-047"
+   },
+   {
+    "numero": "7.3",
+    "titre": "Compteur d'appels",
+    "auto": true,
+    "ancre": "cell-id=07-051"
+   },
+   {
+    "numero": "7.4",
+    "titre": "Constantes partagées",
+    "auto": true,
+    "ancre": "cell-id=07-054"
+   },
+   {
+    "numero": "7.5",
+    "titre": "Supprimer une globale",
+    "auto": true,
+    "ancre": "cell-id=07-057"
+   },
+   {
+    "numero": "7.6",
+    "titre": "Espace de noms anonyme",
+    "auto": true,
+    "ancre": "cell-id=07-060"
+   },
+   {
+    "numero": "7.7",
+    "titre": "Collision avec using namespace std",
+    "auto": true,
+    "ancre": "cell-id=07-063"
+   },
+   {
+    "numero": "7.8",
+    "titre": "🎮 Organiser les constantes du jeu",
+    "auto": false,
+    "ancre": "cell-id=07-066"
+   },
+   {
+    "numero": "7.9",
+    "titre": "Défi : générateur d'identifiants par catégorie",
+    "auto": true,
+    "ancre": "cell-id=07-069"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "titre": "Contrôle du flux et nombres aléatoires",
+  "notebook": "08-controle-du-flux.ipynb",
+  "exercices": [
+   {
+    "numero": "8.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=08-072"
+   },
+   {
+    "numero": "8.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=08-075"
+   },
+   {
+    "numero": "8.3",
+    "titre": "Table de multiplication",
+    "auto": true,
+    "ancre": "cell-id=08-079"
+   },
+   {
+    "numero": "8.4",
+    "titre": "Somme des entiers",
+    "auto": true,
+    "ancre": "cell-id=08-082"
+   },
+   {
+    "numero": "8.5",
+    "titre": "FizzBuzz",
+    "auto": true,
+    "ancre": "cell-id=08-085"
+   },
+   {
+    "numero": "8.6",
+    "titre": "Lettres de l'alphabet",
+    "auto": true,
+    "ancre": "cell-id=08-088"
+   },
+   {
+    "numero": "8.7",
+    "titre": "Motifs d'étoiles",
+    "auto": true,
+    "ancre": "cell-id=08-091"
+   },
+   {
+    "numero": "8.8",
+    "titre": "Calculatrice avec switch",
+    "auto": true,
+    "ancre": "cell-id=08-094"
+   },
+   {
+    "numero": "8.9",
+    "titre": "Nombres premiers",
+    "auto": true,
+    "ancre": "cell-id=08-097"
+   },
+   {
+    "numero": "8.10",
+    "titre": "Lancer de dés",
+    "auto": false,
+    "ancre": "cell-id=08-100"
+   },
+   {
+    "numero": "8.11",
+    "titre": "Le jeu du plus ou moins",
+    "auto": false,
+    "ancre": "cell-id=08-103"
+   },
+   {
+    "numero": "8.12",
+    "titre": "🎮 Pluie de pièces",
+    "auto": false,
+    "ancre": "cell-id=08-106"
+   },
+   {
+    "numero": "8.13",
+    "titre": "Défi : suite de Syracuse",
+    "auto": true,
+    "ancre": "cell-id=08-109"
+   }
+  ]
+ },
+ {
+  "id": "9",
+  "titre": "Tests et gestion des erreurs",
+  "notebook": "09-erreurs-et-tests.ipynb",
+  "exercices": [
+   {
+    "numero": "9.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=09-034"
+   },
+   {
+    "numero": "9.2",
+    "titre": "Écrire des tests",
+    "auto": true,
+    "ancre": "cell-id=09-037"
+   },
+   {
+    "numero": "9.3",
+    "titre": "Trouver les erreurs sémantiques",
+    "auto": true,
+    "ancre": "cell-id=09-040"
+   },
+   {
+    "numero": "9.4",
+    "titre": "Saisie robuste d'un double",
+    "auto": true,
+    "ancre": "cell-id=09-043"
+   },
+   {
+    "numero": "9.5",
+    "titre": "Lire un caractère valide",
+    "auto": true,
+    "ancre": "cell-id=09-046"
+   },
+   {
+    "numero": "9.6",
+    "titre": "static_assert",
+    "auto": false,
+    "ancre": "cell-id=09-049"
+   },
+   {
+    "numero": "9.7",
+    "titre": "Assertions dans le jeu",
+    "auto": false,
+    "ancre": "cell-id=09-052"
+   },
+   {
+    "numero": "9.8",
+    "titre": "Défi : menu robuste",
+    "auto": true,
+    "ancre": "cell-id=09-055"
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "titre": "Conversions de types, alias et auto",
+  "notebook": "10-conversions-alias-auto.ipynb",
+  "exercices": [
+   {
+    "numero": "10.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=10-040"
+   },
+   {
+    "numero": "10.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=10-043"
+   },
+   {
+    "numero": "10.3",
+    "titre": "Corriger les conversions",
+    "auto": true,
+    "ancre": "cell-id=10-047"
+   },
+   {
+    "numero": "10.4",
+    "titre": "Alias de types",
+    "auto": true,
+    "ancre": "cell-id=10-050"
+   },
+   {
+    "numero": "10.5",
+    "titre": "auto : quel type ?",
+    "auto": false,
+    "ancre": "cell-id=10-053"
+   },
+   {
+    "numero": "10.6",
+    "titre": "Comparaisons sûres",
+    "auto": true,
+    "ancre": "cell-id=10-056"
+   },
+   {
+    "numero": "10.7",
+    "titre": "🎮 Conversion pour raylib",
+    "auto": true,
+    "ancre": "cell-id=10-059"
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "titre": "Surcharge de fonctions, templates et constexpr",
+  "notebook": "11-surcharge-templates-constexpr.ipynb",
+  "exercices": [
+   {
+    "numero": "11.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=11-061"
+   },
+   {
+    "numero": "11.2",
+    "titre": "Surcharges d'affichage",
+    "auto": true,
+    "ancre": "cell-id=11-064"
+   },
+   {
+    "numero": "11.3",
+    "titre": "Arguments par défaut",
+    "auto": true,
+    "ancre": "cell-id=11-067"
+   },
+   {
+    "numero": "11.4",
+    "titre": "Template echanger",
+    "auto": true,
+    "ancre": "cell-id=11-070"
+   },
+   {
+    "numero": "11.5",
+    "titre": "Template de moyenne",
+    "auto": true,
+    "ancre": "cell-id=11-073"
+   },
+   {
+    "numero": "11.6",
+    "titre": "Fonctions constexpr",
+    "auto": true,
+    "ancre": "cell-id=11-076"
+   },
+   {
+    "numero": "11.7",
+    "titre": "Template avec paramètre non-type",
+    "auto": true,
+    "ancre": "cell-id=11-079"
+   },
+   {
+    "numero": "11.8",
+    "titre": "Ambiguïtés",
+    "auto": false,
+    "ancre": "cell-id=11-082"
+   },
+   {
+    "numero": "11.9",
+    "titre": "🎮 Surcharges pour raylib",
+    "auto": false,
+    "ancre": "cell-id=11-085"
+   },
+   {
+    "numero": "11.10",
+    "titre": "Défi : tableau de puissances à la compilation",
+    "auto": true,
+    "ancre": "cell-id=11-088"
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "titre": "Références et pointeurs",
+  "notebook": "12-references-et-pointeurs.ipynb",
+  "exercices": [
+   {
+    "numero": "12.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=12-071"
+   },
+   {
+    "numero": "12.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=12-074"
+   },
+   {
+    "numero": "12.3",
+    "titre": "Échanger",
+    "auto": true,
+    "ancre": "cell-id=12-078"
+   },
+   {
+    "numero": "12.4",
+    "titre": "Choisir le mode de passage",
+    "auto": false,
+    "ancre": "cell-id=12-081"
+   },
+   {
+    "numero": "12.5",
+    "titre": "Trouver les bugs",
+    "auto": true,
+    "ancre": "cell-id=12-084"
+   },
+   {
+    "numero": "12.6",
+    "titre": "Min et max en une passe",
+    "auto": true,
+    "ancre": "cell-id=12-087"
+   },
+   {
+    "numero": "12.7",
+    "titre": "Référence vers l'élément le plus grand",
+    "auto": true,
+    "ancre": "cell-id=12-090"
+   },
+   {
+    "numero": "12.8",
+    "titre": "std::optional",
+    "auto": true,
+    "ancre": "cell-id=12-093"
+   },
+   {
+    "numero": "12.9",
+    "titre": "🎮 Mettre à jour par référence",
+    "auto": false,
+    "ancre": "cell-id=12-096"
+   },
+   {
+    "numero": "12.10",
+    "titre": "Défi : pointeur vers le meilleur joueur",
+    "auto": true,
+    "ancre": "cell-id=12-099"
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "titre": "Énumérations et structures",
+  "notebook": "13-enums-et-structs.ipynb",
+  "exercices": [
+   {
+    "numero": "13.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=13-065"
+   },
+   {
+    "numero": "13.2",
+    "titre": "Énumération de directions",
+    "auto": true,
+    "ancre": "cell-id=13-068"
+   },
+   {
+    "numero": "13.3",
+    "titre": "Struct Fraction",
+    "auto": true,
+    "ancre": "cell-id=13-071"
+   },
+   {
+    "numero": "13.4",
+    "titre": "Statistiques d'un site",
+    "auto": true,
+    "ancre": "cell-id=13-074"
+   },
+   {
+    "numero": "13.5",
+    "titre": "Ordre des membres",
+    "auto": true,
+    "ancre": "cell-id=13-077"
+   },
+   {
+    "numero": "13.6",
+    "titre": "Pointeurs vers structs",
+    "auto": true,
+    "ancre": "cell-id=13-080"
+   },
+   {
+    "numero": "13.7",
+    "titre": "Template Triplet",
+    "auto": true,
+    "ancre": "cell-id=13-083"
+   },
+   {
+    "numero": "13.8",
+    "titre": "Machine à états",
+    "auto": true,
+    "ancre": "cell-id=13-086"
+   },
+   {
+    "numero": "13.9",
+    "titre": "🎮 Une struct Piece",
+    "auto": false,
+    "ancre": "cell-id=13-089"
+   },
+   {
+    "numero": "13.10",
+    "titre": "Défi : carte à jouer",
+    "auto": true,
+    "ancre": "cell-id=13-092"
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "titre": "Introduction aux classes",
+  "notebook": "14-introduction-aux-classes.ipynb",
+  "exercices": [
+   {
+    "numero": "14.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=14-062"
+   },
+   {
+    "numero": "14.2",
+    "titre": "Classe Point2D",
+    "auto": true,
+    "ancre": "cell-id=14-065"
+   },
+   {
+    "numero": "14.3",
+    "titre": "Classe Compteur",
+    "auto": true,
+    "ancre": "cell-id=14-068"
+   },
+   {
+    "numero": "14.4",
+    "titre": "Trouver les erreurs",
+    "auto": true,
+    "ancre": "cell-id=14-071"
+   },
+   {
+    "numero": "14.5",
+    "titre": "Classe Date avec invariants",
+    "auto": true,
+    "ancre": "cell-id=14-074"
+   },
+   {
+    "numero": "14.6",
+    "titre": "Ordre de construction",
+    "auto": false,
+    "ancre": "cell-id=14-077"
+   },
+   {
+    "numero": "14.7",
+    "titre": "Copie",
+    "auto": true,
+    "ancre": "cell-id=14-080"
+   },
+   {
+    "numero": "14.8",
+    "titre": "explicit",
+    "auto": true,
+    "ancre": "cell-id=14-083"
+   },
+   {
+    "numero": "14.9",
+    "titre": "🎮 Refactoriser Player",
+    "auto": false,
+    "ancre": "cell-id=14-086"
+   },
+   {
+    "numero": "14.10",
+    "titre": "Défi : classe Pile",
+    "auto": true,
+    "ancre": "cell-id=14-089"
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "titre": "Classes : notions avancées",
+  "notebook": "15-classes-avancees.ipynb",
+  "exercices": [
+   {
+    "numero": "15.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=15-034"
+   },
+   {
+    "numero": "15.2",
+    "titre": "Séparer une classe",
+    "auto": true,
+    "ancre": "cell-id=15-037"
+   },
+   {
+    "numero": "15.3",
+    "titre": "Chaînage",
+    "auto": true,
+    "ancre": "cell-id=15-040"
+   },
+   {
+    "numero": "15.4",
+    "titre": "Destructeurs",
+    "auto": false,
+    "ancre": "cell-id=15-043"
+   },
+   {
+    "numero": "15.5",
+    "titre": "RAII : un chronomètre",
+    "auto": false,
+    "ancre": "cell-id=15-046"
+   },
+   {
+    "numero": "15.6",
+    "titre": "Membres statiques",
+    "auto": true,
+    "ancre": "cell-id=15-049"
+   },
+   {
+    "numero": "15.7",
+    "titre": "Fonction amie",
+    "auto": true,
+    "ancre": "cell-id=15-052"
+   },
+   {
+    "numero": "15.8",
+    "titre": "Template de classe",
+    "auto": true,
+    "ancre": "cell-id=15-055"
+   },
+   {
+    "numero": "15.9",
+    "titre": "🎮 Une fenêtre RAII",
+    "auto": false,
+    "ancre": "cell-id=15-058"
+   },
+   {
+    "numero": "15.10",
+    "titre": "Défi : gestionnaire de ressources par compteur",
+    "auto": true,
+    "ancre": "cell-id=15-061"
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "titre": "Tableaux dynamiques : std::vector",
+  "notebook": "16-std-vector.ipynb",
+  "exercices": [
+   {
+    "numero": "16.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=16-062"
+   },
+   {
+    "numero": "16.2",
+    "titre": "Statistiques",
+    "auto": true,
+    "ancre": "cell-id=16-065"
+   },
+   {
+    "numero": "16.3",
+    "titre": "Saisie d'une liste",
+    "auto": true,
+    "ancre": "cell-id=16-068"
+   },
+   {
+    "numero": "16.4",
+    "titre": "Recherche",
+    "auto": true,
+    "ancre": "cell-id=16-071"
+   },
+   {
+    "numero": "16.5",
+    "titre": "Filtrer",
+    "auto": true,
+    "ancre": "cell-id=16-074"
+   },
+   {
+    "numero": "16.6",
+    "titre": "Inverser en place",
+    "auto": true,
+    "ancre": "cell-id=16-077"
+   },
+   {
+    "numero": "16.7",
+    "titre": "Taille et capacité",
+    "auto": true,
+    "ancre": "cell-id=16-080"
+   },
+   {
+    "numero": "16.8",
+    "titre": "Pile de calcul (notation polonaise inverse)",
+    "auto": true,
+    "ancre": "cell-id=16-083"
+   },
+   {
+    "numero": "16.9",
+    "titre": "Indices par énumération",
+    "auto": true,
+    "ancre": "cell-id=16-086"
+   },
+   {
+    "numero": "16.10",
+    "titre": "🎮 Des pièces dans un vector",
+    "auto": false,
+    "ancre": "cell-id=16-089"
+   },
+   {
+    "numero": "16.11",
+    "titre": "Défi : le crible d'Ératosthène",
+    "auto": true,
+    "ancre": "cell-id=16-092"
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "titre": "Tableaux fixes : std::array et tableaux C",
+  "notebook": "17-std-array-et-tableaux-c.ipynb",
+  "exercices": [
+   {
+    "numero": "17.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=17-051"
+   },
+   {
+    "numero": "17.2",
+    "titre": "Table de prix",
+    "auto": true,
+    "ancre": "cell-id=17-054"
+   },
+   {
+    "numero": "17.3",
+    "titre": "Fonction template sur std::array",
+    "auto": true,
+    "ancre": "cell-id=17-057"
+   },
+   {
+    "numero": "17.4",
+    "titre": "Arithmétique des pointeurs",
+    "auto": false,
+    "ancre": "cell-id=17-060"
+   },
+   {
+    "numero": "17.5",
+    "titre": "std::span",
+    "auto": true,
+    "ancre": "cell-id=17-064"
+   },
+   {
+    "numero": "17.6",
+    "titre": "Chaînes C",
+    "auto": false,
+    "ancre": "cell-id=17-067"
+   },
+   {
+    "numero": "17.7",
+    "titre": "Morpion",
+    "auto": true,
+    "ancre": "cell-id=17-070"
+   },
+   {
+    "numero": "17.8",
+    "titre": "Le jeu de la vie",
+    "auto": true,
+    "ancre": "cell-id=17-073"
+   },
+   {
+    "numero": "17.9",
+    "titre": "🎮 Une carte de niveau",
+    "auto": false,
+    "ancre": "cell-id=17-076"
+   },
+   {
+    "numero": "17.10",
+    "titre": "Défi : rotation d'une grille",
+    "auto": true,
+    "ancre": "cell-id=17-079"
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "titre": "Itérateurs et algorithmes",
+  "notebook": "18-iterateurs-et-algorithmes.ipynb",
+  "exercices": [
+   {
+    "numero": "18.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=18-044"
+   },
+   {
+    "numero": "18.2",
+    "titre": "Tri à bulles",
+    "auto": true,
+    "ancre": "cell-id=18-047"
+   },
+   {
+    "numero": "18.3",
+    "titre": "Remplacer les boucles par des algorithmes",
+    "auto": true,
+    "ancre": "cell-id=18-050"
+   },
+   {
+    "numero": "18.4",
+    "titre": "Classement",
+    "auto": true,
+    "ancre": "cell-id=18-053"
+   },
+   {
+    "numero": "18.5",
+    "titre": "Mélanger et tirer",
+    "auto": false,
+    "ancre": "cell-id=18-056"
+   },
+   {
+    "numero": "18.6",
+    "titre": "Recherche dichotomique",
+    "auto": true,
+    "ancre": "cell-id=18-059"
+   },
+   {
+    "numero": "18.7",
+    "titre": "Mesurer",
+    "auto": false,
+    "ancre": "cell-id=18-062"
+   },
+   {
+    "numero": "18.8",
+    "titre": "🎮 Dessiner du plus loin au plus proche",
+    "auto": false,
+    "ancre": "cell-id=18-065"
+   },
+   {
+    "numero": "18.9",
+    "titre": "Défi : mots les plus fréquents",
+    "auto": true,
+    "ancre": "cell-id=18-068"
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "titre": "Allocation dynamique",
+  "notebook": "19-allocation-dynamique.ipynb",
+  "exercices": [
+   {
+    "numero": "19.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=19-044"
+   },
+   {
+    "numero": "19.2",
+    "titre": "Trouver les bugs",
+    "auto": true,
+    "ancre": "cell-id=19-047"
+   },
+   {
+    "numero": "19.3",
+    "titre": "Noms triés",
+    "auto": true,
+    "ancre": "cell-id=19-050"
+   },
+   {
+    "numero": "19.4",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=19-053"
+   },
+   {
+    "numero": "19.5",
+    "titre": "Un std::vector maison",
+    "auto": true,
+    "ancre": "cell-id=19-057"
+   },
+   {
+    "numero": "19.6",
+    "titre": "Copie profonde",
+    "auto": true,
+    "ancre": "cell-id=19-060"
+   },
+   {
+    "numero": "19.7",
+    "titre": "Matrice à plat",
+    "auto": true,
+    "ancre": "cell-id=19-063"
+   },
+   {
+    "numero": "19.8",
+    "titre": "void et callback",
+    "auto": true,
+    "ancre": "cell-id=19-066"
+   },
+   {
+    "numero": "19.9",
+    "titre": "🎮 Gestionnaire de projectiles",
+    "auto": true,
+    "ancre": "cell-id=19-069"
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "titre": "Fonctions avancées : pointeurs de fonctions, récursion, lambdas",
+  "notebook": "20-fonctions-avancees.ipynb",
+  "exercices": [
+   {
+    "numero": "20.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=20-071"
+   },
+   {
+    "numero": "20.2",
+    "titre": "Calculatrice avec pointeurs de fonctions",
+    "auto": true,
+    "ancre": "cell-id=20-074"
+   },
+   {
+    "numero": "20.3",
+    "titre": "Récursion : échauffement",
+    "auto": false,
+    "ancre": "cell-id=20-077"
+   },
+   {
+    "numero": "20.4",
+    "titre": "Fibonacci rapide",
+    "auto": true,
+    "ancre": "cell-id=20-080"
+   },
+   {
+    "numero": "20.5",
+    "titre": "Prédire l'affichage (captures)",
+    "auto": false,
+    "ancre": "cell-id=20-083"
+   },
+   {
+    "numero": "20.6",
+    "titre": "Tri multicritère",
+    "auto": true,
+    "ancre": "cell-id=20-087"
+   },
+   {
+    "numero": "20.7",
+    "titre": "Générateurs et compteurs",
+    "auto": true,
+    "ancre": "cell-id=20-090"
+   },
+   {
+    "numero": "20.8",
+    "titre": "Arguments de la ligne de commande",
+    "auto": true,
+    "ancre": "cell-id=20-093"
+   },
+   {
+    "numero": "20.9",
+    "titre": "🎮 Remplissage par diffusion",
+    "auto": true,
+    "ancre": "cell-id=20-096"
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "titre": "Surcharge d'opérateurs",
+  "notebook": "21-surcharge-operateurs.ipynb",
+  "exercices": [
+   {
+    "numero": "21.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=21-063"
+   },
+   {
+    "numero": "21.2",
+    "titre": "Fractions",
+    "auto": true,
+    "ancre": "cell-id=21-066"
+   },
+   {
+    "numero": "21.3",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=21-069"
+   },
+   {
+    "numero": "21.4",
+    "titre": "Le Vec2 de ton jeu",
+    "auto": true,
+    "ancre": "cell-id=21-073"
+   },
+   {
+    "numero": "21.5",
+    "titre": "Une heure qui boucle",
+    "auto": true,
+    "ancre": "cell-id=21-076"
+   },
+   {
+    "numero": "21.6",
+    "titre": "Matrice 2 × 2",
+    "auto": true,
+    "ancre": "cell-id=21-079"
+   },
+   {
+    "numero": "21.7",
+    "titre": "Chaîne de caractères maison (copie profonde)",
+    "auto": true,
+    "ancre": "cell-id=21-082"
+   },
+   {
+    "numero": "21.8",
+    "titre": "Foncteur de filtrage",
+    "auto": true,
+    "ancre": "cell-id=21-085"
+   },
+   {
+    "numero": "21.9",
+    "titre": "Trouver les problèmes",
+    "auto": true,
+    "ancre": "cell-id=21-088"
+   },
+   {
+    "numero": "21.10",
+    "titre": "🎮 Les opérateurs de raymath",
+    "auto": false,
+    "ancre": "cell-id=21-091"
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "titre": "Sémantique de déplacement et pointeurs intelligents",
+  "notebook": "22-deplacement-et-pointeurs-intelligents.ipynb",
+  "exercices": [
+   {
+    "numero": "22.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=22-043"
+   },
+   {
+    "numero": "22.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=22-046"
+   },
+   {
+    "numero": "22.3",
+    "titre": "Ajouter le déplacement",
+    "auto": true,
+    "ancre": "cell-id=22-050"
+   },
+   {
+    "numero": "22.4",
+    "titre": "Remplacer les new",
+    "auto": true,
+    "ancre": "cell-id=22-053"
+   },
+   {
+    "numero": "22.5",
+    "titre": "Une file de commandes",
+    "auto": true,
+    "ancre": "cell-id=22-056"
+   },
+   {
+    "numero": "22.6",
+    "titre": "Cache de modèles avec shared_ptr et weak_ptr",
+    "auto": true,
+    "ancre": "cell-id=22-059"
+   },
+   {
+    "numero": "22.7",
+    "titre": "Arbre de scène",
+    "auto": true,
+    "ancre": "cell-id=22-062"
+   },
+   {
+    "numero": "22.8",
+    "titre": "🎮 Une ressource raylib déplaçable",
+    "auto": false,
+    "ancre": "cell-id=22-065"
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "titre": "Relations entre objets",
+  "notebook": "23-relations-entre-objets.ipynb",
+  "exercices": [
+   {
+    "numero": "23.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=23-028"
+   },
+   {
+    "numero": "23.2",
+    "titre": "Composition : un personnage",
+    "auto": true,
+    "ancre": "cell-id=23-031"
+   },
+   {
+    "numero": "23.3",
+    "titre": "Agrégation : la caméra et sa cible",
+    "auto": true,
+    "ancre": "cell-id=23-034"
+   },
+   {
+    "numero": "23.4",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=23-037"
+   },
+   {
+    "numero": "23.5",
+    "titre": "Association bidirectionnelle",
+    "auto": true,
+    "ancre": "cell-id=23-041"
+   },
+   {
+    "numero": "23.6",
+    "titre": "Conteneur : une pile d'annulation",
+    "auto": true,
+    "ancre": "cell-id=23-044"
+   },
+   {
+    "numero": "23.7",
+    "titre": "initializer_list et affectation",
+    "auto": true,
+    "ancre": "cell-id=23-047"
+   },
+   {
+    "numero": "23.8",
+    "titre": "🎮 Inventaire à emplacements",
+    "auto": true,
+    "ancre": "cell-id=23-050"
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "titre": "Héritage",
+  "notebook": "24-heritage.ipynb",
+  "exercices": [
+   {
+    "numero": "24.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=24-043"
+   },
+   {
+    "numero": "24.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=24-046"
+   },
+   {
+    "numero": "24.3",
+    "titre": "Hiérarchie de formes",
+    "auto": true,
+    "ancre": "cell-id=24-050"
+   },
+   {
+    "numero": "24.4",
+    "titre": "Redéfinir et étendre",
+    "auto": true,
+    "ancre": "cell-id=24-053"
+   },
+   {
+    "numero": "24.5",
+    "titre": "Le piège du type déclaré",
+    "auto": false,
+    "ancre": "cell-id=24-056"
+   },
+   {
+    "numero": "24.6",
+    "titre": "Accès hérités",
+    "auto": false,
+    "ancre": "cell-id=24-060"
+   },
+   {
+    "numero": "24.7",
+    "titre": "Masquage",
+    "auto": true,
+    "ancre": "cell-id=24-063"
+   },
+   {
+    "numero": "24.8",
+    "titre": "🎮 Composition ou héritage ?",
+    "auto": false,
+    "ancre": "cell-id=24-066"
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "titre": "Fonctions virtuelles et polymorphisme",
+  "notebook": "25-fonctions-virtuelles-et-polymorphisme.ipynb",
+  "exercices": [
+   {
+    "numero": "25.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=25-045"
+   },
+   {
+    "numero": "25.2",
+    "titre": "Formes polymorphes",
+    "auto": true,
+    "ancre": "cell-id=25-048"
+   },
+   {
+    "numero": "25.3",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=25-051"
+   },
+   {
+    "numero": "25.4",
+    "titre": "Trouver les bugs",
+    "auto": true,
+    "ancre": "cell-id=25-055"
+   },
+   {
+    "numero": "25.5",
+    "titre": "Cloner un objet polymorphe",
+    "auto": true,
+    "ancre": "cell-id=25-058"
+   },
+   {
+    "numero": "25.6",
+    "titre": "Interfaces",
+    "auto": true,
+    "ancre": "cell-id=25-061"
+   },
+   {
+    "numero": "25.7",
+    "titre": "Remplacer dynamic_cast par une fonction virtuelle",
+    "auto": true,
+    "ancre": "cell-id=25-064"
+   },
+   {
+    "numero": "25.8",
+    "titre": "🎮 Une scène raylib polymorphe",
+    "auto": false,
+    "ancre": "cell-id=25-067"
+   }
+  ]
+ },
+ {
+  "id": "26",
+  "titre": "Templates de classes",
+  "notebook": "26-templates-de-classes.ipynb",
+  "exercices": [
+   {
+    "numero": "26.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=26-036"
+   },
+   {
+    "numero": "26.2",
+    "titre": "Une file générique",
+    "auto": true,
+    "ancre": "cell-id=26-039"
+   },
+   {
+    "numero": "26.3",
+    "titre": "Vecteur<T, N> générique",
+    "auto": true,
+    "ancre": "cell-id=26-042"
+   },
+   {
+    "numero": "26.4",
+    "titre": "Spécialisation",
+    "auto": true,
+    "ancre": "cell-id=26-045"
+   },
+   {
+    "numero": "26.5",
+    "titre": "Concepts",
+    "auto": true,
+    "ancre": "cell-id=26-048"
+   },
+   {
+    "numero": "26.6",
+    "titre": "🎮 Un gestionnaire de ressources générique",
+    "auto": true,
+    "ancre": "cell-id=26-051"
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "titre": "Exceptions",
+  "notebook": "27-exceptions.ipynb",
+  "exercices": [
+   {
+    "numero": "27.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=27-051"
+   },
+   {
+    "numero": "27.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=27-054"
+   },
+   {
+    "numero": "27.3",
+    "titre": "Classe Fraction sûre",
+    "auto": true,
+    "ancre": "cell-id=27-058"
+   },
+   {
+    "numero": "27.4",
+    "titre": "Hiérarchie d'exceptions pour un chargeur de niveau",
+    "auto": true,
+    "ancre": "cell-id=27-061"
+   },
+   {
+    "numero": "27.5",
+    "titre": "Garantie forte",
+    "auto": true,
+    "ancre": "cell-id=27-064"
+   },
+   {
+    "numero": "27.6",
+    "titre": "std::optional contre exception",
+    "auto": true,
+    "ancre": "cell-id=27-067"
+   },
+   {
+    "numero": "27.7",
+    "titre": "🎮 Démarrage robuste",
+    "auto": true,
+    "ancre": "cell-id=27-070"
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "titre": "Entrées/sorties et fichiers",
+  "notebook": "28-entrees-sorties-et-fichiers.ipynb",
+  "exercices": [
+   {
+    "numero": "28.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=28-065"
+   },
+   {
+    "numero": "28.2",
+    "titre": "Prédire l'affichage",
+    "auto": false,
+    "ancre": "cell-id=28-068"
+   },
+   {
+    "numero": "28.3",
+    "titre": "Tableau des scores",
+    "auto": true,
+    "ancre": "cell-id=28-072"
+   },
+   {
+    "numero": "28.4",
+    "titre": "Compter dans un fichier",
+    "auto": false,
+    "ancre": "cell-id=28-075"
+   },
+   {
+    "numero": "28.5",
+    "titre": "Fichier de configuration",
+    "auto": true,
+    "ancre": "cell-id=28-078"
+   },
+   {
+    "numero": "28.6",
+    "titre": "Sauvegarde binaire",
+    "auto": true,
+    "ancre": "cell-id=28-081"
+   },
+   {
+    "numero": "28.7",
+    "titre": "Gestionnaire d'emplacements de sauvegarde",
+    "auto": true,
+    "ancre": "cell-id=28-084"
+   },
+   {
+    "numero": "28.8",
+    "titre": "🎮 Charger un niveau depuis un fichier texte",
+    "auto": true,
+    "ancre": "cell-id=28-087"
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "titre": "Bases de données avec SQLite",
+  "notebook": "29-bases-de-donnees-sqlite.ipynb",
+  "exercices": [
+   {
+    "numero": "29.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=29-034"
+   },
+   {
+    "numero": "29.2",
+    "titre": "Ta première table",
+    "auto": true,
+    "ancre": "cell-id=29-037"
+   },
+   {
+    "numero": "29.3",
+    "titre": "Recherche paramétrée",
+    "auto": true,
+    "ancre": "cell-id=29-040"
+   },
+   {
+    "numero": "29.4",
+    "titre": "Des lignes aux objets, avec NULL",
+    "auto": true,
+    "ancre": "cell-id=29-043"
+   },
+   {
+    "numero": "29.5",
+    "titre": "Statistiques avec GROUP BY",
+    "auto": true,
+    "ancre": "cell-id=29-046"
+   },
+   {
+    "numero": "29.6",
+    "titre": "Une transaction qui échoue",
+    "auto": true,
+    "ancre": "cell-id=29-049"
+   },
+   {
+    "numero": "29.7",
+    "titre": "Jointure : l'historique d'une image",
+    "auto": true,
+    "ancre": "cell-id=29-052"
+   },
+   {
+    "numero": "29.8",
+    "titre": "Un dépôt pour les traitements",
+    "auto": true,
+    "ancre": "cell-id=29-055"
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "titre": "Interfaces graphiques avec Qt",
+  "notebook": "30-interfaces-graphiques-qt.ipynb",
+  "exercices": [
+   {
+    "numero": "30.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=30-038"
+   },
+   {
+    "numero": "30.2",
+    "titre": "Un formulaire de réglages",
+    "auto": true,
+    "ancre": "cell-id=30-041"
+   },
+   {
+    "numero": "30.3",
+    "titre": "Un compteur de clics",
+    "auto": true,
+    "ancre": "cell-id=30-044"
+   },
+   {
+    "numero": "30.4",
+    "titre": "Un convertisseur dans les deux sens",
+    "auto": true,
+    "ancre": "cell-id=30-047"
+   },
+   {
+    "numero": "30.5",
+    "titre": "Un widget avec son propre signal",
+    "auto": true,
+    "ancre": "cell-id=30-050"
+   },
+   {
+    "numero": "30.6",
+    "titre": "Correction gamma en direct",
+    "auto": true,
+    "ancre": "cell-id=30-053"
+   },
+   {
+    "numero": "30.7",
+    "titre": "Dessiner un profil d'intensité",
+    "auto": false,
+    "ancre": "cell-id=30-056"
+   },
+   {
+    "numero": "30.8",
+    "titre": "Une visionneuse avec menus",
+    "auto": true,
+    "ancre": "cell-id=30-059"
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "titre": "Une application complète : interface, images et base de données",
+  "notebook": "31-application-complete.ipynb",
+  "exercices": [
+   {
+    "numero": "31.1",
+    "titre": "Questions de cours",
+    "auto": false,
+    "ancre": "cell-id=31-014"
+   },
+   {
+    "numero": "31.2",
+    "titre": "Un dépôt avec QSqlQuery",
+    "auto": true,
+    "ancre": "cell-id=31-017"
+   },
+   {
+    "numero": "31.3",
+    "titre": "Filtrer un tableau pendant la frappe",
+    "auto": true,
+    "ancre": "cell-id=31-020"
+   },
+   {
+    "numero": "31.4",
+    "titre": "Supprimer l'image sélectionnée",
+    "auto": true,
+    "ancre": "cell-id=31-023"
+   }
+  ]
+ },
+ {
+  "id": "A",
+  "titre": "Bibliothèques, CMake et raylib",
+  "notebook": "A-bibliotheques-cmake-raylib.ipynb",
+  "exercices": [
+   {
+    "numero": "A.1",
+    "titre": "Diagnostiquer les erreurs de compilation",
+    "auto": false,
+    "ancre": "cell-id=a--026"
+   },
+   {
+    "numero": "A.2",
+    "titre": "Restructurer le projet de départ",
+    "auto": false,
+    "ancre": "cell-id=a--029"
+   },
+   {
+    "numero": "A.3",
+    "titre": "Les ressources",
+    "auto": false,
+    "ancre": "cell-id=a--032"
+   },
+   {
+    "numero": "A.4",
+    "titre": "Debug, Release et performances",
+    "auto": false,
+    "ancre": "cell-id=a--035"
+   },
+   {
+    "numero": "A.5",
+    "titre": "Une bibliothèque header-only",
+    "auto": false,
+    "ancre": "cell-id=a--038"
+   }
+  ]
+ },
+ {
+  "id": "B",
+  "titre": "Nouveautés de C++11 à C++23",
+  "notebook": "B-nouveautes-cpp11-a-cpp23.ipynb",
+  "exercices": [
+   {
+    "numero": "B.1",
+    "titre": "Dater le code",
+    "auto": false,
+    "ancre": "cell-id=b--040"
+   },
+   {
+    "numero": "B.2",
+    "titre": "Templates variadiques",
+    "auto": true,
+    "ancre": "cell-id=b--043"
+   },
+   {
+    "numero": "B.3",
+    "titre": "Une machine à états avec std::variant",
+    "auto": true,
+    "ancre": "cell-id=b--046"
+   },
+   {
+    "numero": "B.4",
+    "titre": "Ranges",
+    "auto": true,
+    "ancre": "cell-id=b--049"
+   },
+   {
+    "numero": "B.5",
+    "titre": "std::span et std::unordered_map",
+    "auto": true,
+    "ancre": "cell-id=b--052"
+   }
+  ]
+ }
+]

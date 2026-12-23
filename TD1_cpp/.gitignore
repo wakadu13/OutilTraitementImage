@@ -1,0 +1,4 @@
+build/
+.pixi/
+sorties/
+.ipynb_checkpoints/

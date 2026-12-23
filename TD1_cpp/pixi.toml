@@ -1,0 +1,51 @@
+# Environnement local du projet, equivalent de pyproject.toml + uv.
+#
+# Deux plateformes :
+# - linux-64 (Ubuntu sous WSL, recommande) : tout vient de conda-forge, compilateur
+#   compris. Rien de Microsoft a installer.
+# - win-64 : le programme compile (pixi run start) necessite les "Build Tools"
+#   de Visual Studio ; les notebooks C++, eux, ne marchent PAS (xeus-cpp ne trouve pas le
+#   runtime MSVC). Pour les notebooks, utiliser WSL.
+[workspace]
+name = "td1-cpp"
+version = "0.1.0"
+description = "TD1 d'outils de traitement d'images, version C++ / OpenCV"
+channels = ["conda-forge"]
+platforms = ["linux-64", "win-64"]
+
+[dependencies]
+libopencv = ">=4.8"
+cmake = ">=3.24"
+ninja = "*"
+# Pour les notebooks C++ (noyau xeus-cpp "C++17")
+xeus-cpp = ">=0.11"
+jupyterlab = "*"
+clangxx = "23.*"
+
+# Sous Linux on compile avec clang, pas GCC : le noyau xeus-cpp reprend les
+# dossiers d'en-tetes de la commande "c++", et ceux de GCC (emmintrin.h...)
+# font planter clang des qu'on inclut OpenCV. L'activation place donc devant
+# le PATH un "c++" qui appelle clang (outils/linux-bin/c++).
+[target.linux-64.dependencies]
+clangxx_linux-64 = "23.*"
+
+[target.linux-64.activation]
+scripts = ["outils/activate-linux.sh"]
+
+[target.win-64.dependencies]
+cxx-compiler = "*"
+
+[tasks]
+configure = "cmake -G Ninja -S . -B build -DCMAKE_BUILD_TYPE=Release"
+build = { cmd = "cmake --build build", depends-on = ["configure"] }
+# Lance le TD : les images produites vont dans sorties/
+start = { cmd = "build/td1 ../TD1/image", depends-on = ["build"] }
+# Meme chose, avec une fenetre par image (une touche pour passer a la suivante)
+show = { cmd = "build/td1 ../TD1/image --show", depends-on = ["build"] }
+# Ouvre JupyterLab sur les notebooks C++ (noyau "C++17")
+notebook = "jupyter lab --no-browser"
+
+# Le noyau C++ ne marche pas sous Windows : lancee depuis PowerShell, la commande
+# demarre la tache "notebook" de Linux dans Ubuntu (WSL), dans ce meme dossier.
+[target.win-64.tasks]
+notebook = "wsl -d Ubuntu -- bash -lc '~/.pixi/bin/pixi run notebook'"
